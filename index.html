@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EcoTrack ERP | Download do Instalador Corporativo Oficial</title>
+    <title>EcoTrack ERP | Gestão Ambiental e Logística Reversa | SilvioTech</title>
+    <meta name="description" content="EcoTrack ERP: controle de resíduos, frota, motoristas e documentos de destinação em um só sistema para Windows. Teste grátis por 15 dias.">
     <style>
         body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8fafc; color: #2c3e50; line-height: 1.6; }
         .header { background: linear-gradient(135deg, #1a252f, #111827); color: white; padding: 70px 20px; text-align: center; border-bottom: 5px solid #2ecc71; }
@@ -14,126 +15,199 @@
         .grid-vantagens { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 30px; }
         .card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.03); border-top: 4px solid #3498db; transition: transform 0.2s; }
         .card:hover { transform: translateY(-3px); }
+        .card h3 { margin-top: 0; }
+        .passos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-top: 20px; }
+        .passo { background: white; border-radius: 8px; padding: 18px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.03); font-size: 14px; }
+        .passo b { display: block; font-size: 26px; color: #2ecc71; }
+        .aviso { background: #fff7dc; border-left: 5px solid #f1c40f; padding: 15px 20px; border-radius: 6px; font-size: 14px; margin-top: 25px; }
         .formulario-leads { background: white; padding: 35px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); margin-top: 40px; border: 2px solid #2ecc71; }
         .formulario-leads h3 { color: #1e293b; font-size: 22px; margin-bottom: 5px; }
         label { display: block; font-weight: bold; font-size: 13px; color: #475569; margin-bottom: 5px; margin-top: 10px; }
         input { width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 6px; border: 1px solid #cbd5e1; box-sizing: border-box; font-size: 15px; background: #f8fafc; transition: border 0.2s; }
         input:focus { border-color: #2ecc71; outline: none; background: white; }
-        button { background: linear-gradient(135deg, #2ecc71, #27ae60); color: white; border: none; font-weight: bold; padding: 15px; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 16px; width: 100%; box-shadow: 0 4px 15px rgba(46,204,113,0.3); transition: 0.2s; margin-top: 15px; }
-        button:hover { background: linear-gradient(135deg, #27ae60, #219653); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(46,204,113,0.4); }
+        button, .btn-baixar { background: linear-gradient(135deg, #2ecc71, #27ae60); color: white; border: none; font-weight: bold; padding: 15px; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 16px; width: 100%; box-shadow: 0 4px 15px rgba(46,204,113,0.3); transition: 0.2s; margin-top: 15px; display: block; text-align: center; text-decoration: none; box-sizing: border-box; }
+        button:hover, .btn-baixar:hover { background: linear-gradient(135deg, #27ae60, #219653); transform: translateY(-1px); }
+        button:disabled { background: #7f8c8d; cursor: default; transform: none; }
+        .msg { display: none; padding: 14px; border-radius: 6px; font-size: 14px; margin-top: 15px; }
+        .msg.erro { background: #fde8e8; color: #c0392b; border: 1px solid #f8b4b4; }
+        .msg.ok { background: #e8f8f5; color: #1e8449; border: 1px solid #a3e4d7; }
+        .privacidade { font-size: 12px; color: #64748b; margin-top: 10px; }
         .footer { text-align: center; padding: 35px; color: #64748b; font-size: 13px; background: #f1f5f9; margin-top: 60px; border-top: 1px solid #e2e8f0; }
+        @media (max-width: 720px) { .grid-vantagens, .passos { grid-template-columns: 1fr; } .header h1 { font-size: 30px; } }
     </style>
 </head>
 <body>
 
 <div class="header">
-    <div class="badge-download">🚀 Lançamento Oficial: Modo de Testes Liberado</div>
-    <h1>🌿 EcoTrack ERP — SilvioTech v2.0</h1>
-    <p>Zere as multas ambientais do SINIR e instale a biometria facial antifraude de portaria com amarração definitiva de placas e cores de reboques na guarita da sua planta industrial.</p>
+    <div class="badge-download">🚀 Teste grátis por 15 dias</div>
+    <h1>🌿 EcoTrack ERP</h1>
+    <p>Sistema de gestão ambiental e logística reversa para empresas com pátio e frota. Controle resíduos, motoristas, veículos e documentos de destinação em um só lugar e reduza o risco de problemas por falhas de controle.</p>
 </div>
 
 <div class="container">
-    <h2>🎯 Inteligência Logística e Compliance Ambiental de Prateleira</h2>
+    <h2>🎯 Controle de pátio, frota e destinação de resíduos</h2>
     <div class="grid-vantagens">
         <div class="card">
-            <h3>📷 Biometria Facial na Guarita</h3>
-            <p>Varre os arquivos locais pelo CPF do condutor em milissegundos. Se o motorista físico na cabine for diferente do cadastrado oficial, o sistema emite alerta crítico de sequestro ou clonagem na guarita.</p>
+            <h3>🪪 Frota Segura e Portaria</h3>
+            <p>Cadastre motoristas com CPF, foto, CNH e validade, e veículos com placas e cores de caminhão e reboque. A equipe da guarita confere os dados com o cadastro e o sistema avisa quando a CNH está vencida.</p>
         </div>
         <div class="card" style="border-top-color: #e67e22;">
-            <h3>🚛 Amarração de Placas e Reboques</h3>
-            <p>Registra o par de placas (Caminhão e Carreta) e as cores de fábrica dos contêineres no HD. Evita o golpe do desvio de carga e troca de reboques em postos de rodovias durante o trajeto até a usina.</p>
+            <h3>🚛 Registro e Despacho de Cargas</h3>
+            <p>Registre os resíduos pesados por lote e gere o despacho com número de controle, vinculando motorista, veículo, destino e pesos de cada resíduo da carga, com via impressa para o motorista.</p>
+        </div>
+        <div class="card" style="border-top-color: #2ecc71;">
+            <h3>🏢 Portal da Usina</h3>
+            <p>A usina de destino confirma o recebimento pelo número do despacho, e a empresa mantém o histórico de recebimentos e de certificados registrados.</p>
         </div>
         <div class="card" style="border-top-color: #e74c3c;">
-            <h3>🛡️ Caixa-Preta e Auditoria Inviolável</h3>
-            <p>Registro imutável de logs industriais. Monitore tentativas de burlar prazos de balança e alertas fiscais com relatórios blindados em criptografia SHA-256 prontos para fiscalizações do Ibama.</p>
+            <h3>🛡️ Caixa-Preta de Auditoria</h3>
+            <p>Registro das ocorrências importantes, com data, operador e status, como trocas de licença, tentativas de alteração e ações sensíveis, para você saber quem fez o quê e quando.</p>
         </div>
         <div class="card" style="border-top-color: #9b59b6;">
-            <h3>📊 Centro de Inteligência ESG</h3>
-            <p>Cálculo contábil automático de CO₂ economizado e gráficos de pizza dinâmicos de composição de resíduos destinados para elevar instantaneamente os índices de governança socioambiental da marca.</p>
+            <h3>📊 Inteligência ESG</h3>
+            <p>Acompanhe a meta mensal de reciclagem, o CO₂ economizado e a distribuição dos materiais, com filtros por período, resíduo e usina. Gere relatório em PDF e exporte para planilha.</p>
+        </div>
+        <div class="card" style="border-top-color: #34495e;">
+            <h3>🔐 Acesso por perfil, dados no seu computador</h3>
+            <p>Perfis de gerente, operador e usina parceira, com senhas próprias. Os dados ficam no computador da sua empresa, sem depender de internet para o dia a dia.</p>
         </div>
     </div>
-    <!-- 📥 FORMULÁRIO INTELIGENTE DE CAPTURA COM LINK DE DOWNLOAD DIRETO DO MEGA [e6] -->
-    <div class="formulario-leads" id="download-secao">
-        <h3 style="margin-top:0; color:#1e293b; text-align: center;">📥 Baixar Instalador Oficial do EcoTrack ERP (111 MB)</h3>
-        <p style="text-align: center; color:#64748b; font-size: 14px; margin-top:-5px;">Preencha a homologação institucional abaixo para liberar instantaneamente o link de download direto na nuvem do MEGA.</p>
-        
-        <!-- 🛡️ CONEXÃO VIA FORMSPREE DIRECIONADA PARA O E-MAIL COMERCIAL DA SILVIOTECH [e6] -->
-         
-        <form id="formulario-silviotech-leads" action="https://formspree.io/f/mrpbyork" method="POST">
-            <label>Razão Social da Indústria:</label>
-            <input type="text" name="Razao_Social_Empresa" placeholder="Ex: Nome da Empresa" required>
-            
-            <label>CNPJ Institucional Corporativo:</label>
-            <input type="text" name="CNPJ_Industrial" placeholder="Digite apenas os números do CNPJ" required>
-            
-            <label>Telefone / WhatsApp Comercial (Com DDD):</label>
-            <input type="text" name="WhatsApp_Contato" placeholder="Ex: (00) 90000-0000" required>
-            
-            <label>Nome Completo do Diretor / Contato:</label>
-            <input type="text" name="Nome_Diretor_Contato" placeholder="Ex: Nome do Diretor" required>
-            
-            <!-- Campo invisível anti-robô para blindar o seu e-mail contra SPAM [e6] -->
-            <input type="text" name="_gotcha" style="display:none">
 
-            <p style="text-align: center; color:#2980b9; font-size: 14px; font-weight: bold; margin-top:-5px;">
-    🔒 SEGURANÇA B2B: O instalador configurará automaticamente o seu perfil temporário de testes com validade jurídica de 15 dias.
-</p>
-            
-            <button type="submit" id="btn-submeter-lead">Homologar Dados e Iniciar Download</button>
+    <h2 style="margin-top:45px">🧭 Como começar</h2>
+    <div class="passos">
+        <div class="passo"><b>1</b>Preencha o formulário abaixo</div>
+        <div class="passo"><b>2</b>Baixe o instalador para Windows</div>
+        <div class="passo"><b>3</b>Instale e teste por 15 dias</div>
+        <div class="passo"><b>4</b>Ative com a chave de licença</div>
+    </div>
+
+    <div class="aviso">
+        <b>Requisitos:</b> Windows 10 ou superior. A internet só é necessária para a busca automática de CNPJ.<br>
+        <b>Ao instalar:</b> o Windows pode exibir o aviso "O Windows protegeu seu computador". Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.
+    </div>
+    <div class="aviso" style="background:#eef6fd; border-left-color:#3498db;">
+        <b>Importante:</b> os documentos gerados pelo EcoTrack ERP são de controle interno e não substituem o MTR oficial do SINIR nem os documentos exigidos pelos órgãos ambientais. O sistema ajuda a organizar e a comprovar o controle, mas não garante, por si só, a ausência de autuações.
+    </div>
+
+    <div class="formulario-leads" id="download-secao">
+        <h3 style="margin-top:0; text-align: center;">📥 Baixar o instalador do EcoTrack ERP</h3>
+        <p style="text-align: center; color:#64748b; font-size: 14px; margin-top:-5px;">Preencha os dados abaixo para liberar o link de download.</p>
+
+        <form id="formulario-silviotech-leads" action="https://formspree.io" method="POST" novalidate>
+            <label for="razao">Razão social da empresa:</label>
+            <input type="text" id="razao" name="Razao_Social_Empresa" placeholder="Nome da empresa" required>
+
+            <label for="cnpj">CNPJ:</label>
+            <input type="text" id="cnpj" name="CNPJ" placeholder="Somente números" inputmode="numeric" maxlength="18" required>
+
+            <label for="fone">Telefone / WhatsApp (com DDD):</label>
+            <input type="text" id="fone" name="WhatsApp_Contato" placeholder="(DDD) número" inputmode="tel" required>
+
+            <label for="contato">Nome do responsável:</label>
+            <input type="text" id="contato" name="Nome_Responsavel_Contato" placeholder="Nome e sobrenome" required>
+
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <button type="submit" id="btn-submeter-lead">Liberar download</button>
+            <p class="privacidade">Ao enviar, você autoriza a SilvioTech a entrar em contato sobre o EcoTrack ERP usando os dados informados. Usamos essas informações somente para atendimento comercial.</p>
         </form>
+
+        <div class="msg erro" id="msg-erro"></div>
+        <div class="msg ok" id="msg-ok">
+            <b>✅ Dados recebidos!</b> Clique abaixo para baixar o instalador.
+            <a class="btn-baixar" id="link-download" href="#" target="_blank" rel="noopener">Baixar instalador do EcoTrack ERP</a>
+        </div>
     </div>
 </div>
 
 <div class="footer">
-    <p>© 2026 SilvioTech Soluções Tecnológicas Ltda. Todos os direitos reservados.</p>
-    <p>Plataforma homologada e atualizada em total conformidade com as diretrizes do Ministério do Meio Ambiente e SINIR nacional.</p>
+    <p>© 2026 SilvioTech. Todos os direitos reservados.</p>
+    <p>EcoTrack ERP — versão 1.0.0 para Windows 10 ou superior.</p>
 </div>
 
-<!-- 🧠 MOTOR JAVASCRIPT: INTERCEPTA O ENVIO, DISPARA PARA O SEU E-MAIL E ABRE O MEGA AUTOMATICAMENTE [e6] -->
 <script>
-    const formularioLeads = document.getElementById('formulario-silviotech-leads');
-    const botaoSubmeter = document.getElementById('btn-submeter-lead');
+    // CONFIGURAÇÃO: cole aqui o link do NOVO instalador (Instalar-EcoTrack-ERP.exe)
+    const LINK_DOWNLOAD = 'https://mega.nz/file/EJIBXSBB#VclxjN_LfM7mMZVfk-tIbbHBdO_j2DfnvjT3Cs46leQ';
 
-    if (formularioLeads) {
-        formularioLeads.addEventListener('submit', async function(evento) {
-            evento.preventDefault(); // Tranca o recarregamento padrão de página antiga [e6]
-            
-            if (botaoSubmeter) {
-                botaoSubmeter.innerText = "⏳ Processando Credenciais...";
-                botaoSubmeter.disabled = true;
-                botaoSubmeter.style.background = "#7f8c8d";
+    const form = document.getElementById('formulario-silviotech-leads');
+    const botao = document.getElementById('btn-submeter-lead');
+    const msgErro = document.getElementById('msg-erro');
+    const msgOk = document.getElementById('msg-ok');
+    const campoCnpj = document.getElementById('cnpj');
+
+    function validarCNPJ(valor) {
+        const c = String(valor).replace(/\D/g, '');
+        if (c.length !== 14 || /^(\d)\1{13}$/.test(c)) return false;
+        const calc = (base) => {
+            let soma = 0, pos = base.length - 7;
+            for (let i = base.length; i >= 1; i--) {
+                soma += Number(base.charAt(base.length - i)) * pos--;
+                if (pos < 2) pos = 9;
             }
-
-            const dadosFormulario = new FormData(formularioLeads);
-
-            try {
-                // Dispara o payload binário para a central do Formspree em segundo plano [e6]
-                const respostaNuvem = await fetch(formularioLeads.action, {
-                    method: formularioLeads.method,
-                    body: dadosFormulario,
-                    headers: { 'Accept': 'application/json' }
-                });
-
-                if (respostaNuvem.ok) {
-                    // 🎉 APOTEOSE COMERCIAL: O lead caiu no silviotech5@gmail.com, libera o MEGA na tela do cliente! [e6]
-                    window.open('https://mega.nz/file/AYpDnC6Z#78pVmi5PdHSwCh99Hhuaez0mLJ8FAW_B4T5JTkWbsDg', '_blank');
-                    
-                    alert("✅ SilvioTech: Seus dados foram homologados com sucesso no Compliance! O download do instalador de 111 MB foi iniciado automaticamente em uma nova aba.");
-                    formularioLeads.reset(); // Limpa as caixas de texto para o próximo fluxo [e6]
-                } else {
-                    alert("🚨 Erro de comunicação com o servidor de e-mails. Tente novamente em alguns instantes.");
-                }
-            } catch (erroRede) {
-                alert("🚨 Falha ao conectar à central de cadastros na internet. Verifique sua conexão.");
-            } finally {
-                if (botaoSubmeter) {
-                    botaoSubmeter.innerText = "Homologar Dados e Iniciar Download";
-                    botaoSubmeter.disabled = false;
-                    botaoSubmeter.style.background = "linear-gradient(135deg, #2ecc71, #27ae60)";
-                }
-            }
-        });
+            const r = soma % 11;
+            return r < 2 ? 0 : 11 - r;
+        };
+        const d1 = calc(c.substring(0, 12));
+        const d2 = calc(c.substring(0, 12) + d1);
+        return d1 === Number(c.charAt(12)) && d2 === Number(c.charAt(13));
     }
+
+    function mostrarErro(texto) {
+        msgOk.style.display = 'none';
+        msgErro.textContent = texto;
+        msgErro.style.display = 'block';
+    }
+
+    campoCnpj.addEventListener('input', (e) => {
+        let v = e.target.value.replace(/\D/g, '').substring(0, 14);
+        v = v.replace(/^(\d{2})(\d)/, '$1.$2')
+             .replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3')
+             .replace(/\.(\d{3})(\d)/, '.$1/$2')
+             .replace(/(\d{4})(\d)/, '$1-$2');
+        e.target.value = v;
+    });
+
+    form.addEventListener('submit', async (evento) => {
+        evento.preventDefault();
+        msgErro.style.display = 'none';
+
+        if (!form.razao.value.trim() || !form.fone.value.trim() || !form.contato.value.trim()) {
+            mostrarErro('Preencha todos os campos para continuar.');
+            return;
+        }
+        if (!validarCNPJ(campoCnpj.value)) {
+            mostrarErro('O CNPJ informado é inválido. Confira os números.');
+            return;
+        }
+        if (LINK_DOWNLOAD.indexOf('http') !== 0) {
+            mostrarErro('O download está temporariamente indisponível. Tente novamente mais tarde.');
+            return;
+        }
+
+        botao.disabled = true;
+        botao.textContent = '⏳ Enviando...';
+
+        try {
+            const resposta = await fetch(form.action, {
+                method: form.method,
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (resposta.ok) {
+                document.getElementById('link-download').href = LINK_DOWNLOAD;
+                msgOk.style.display = 'block';
+                form.reset();
+            } else {
+                mostrarErro('Não foi possível enviar seus dados agora. Tente novamente em instantes.');
+            }
+        } catch (erro) {
+            mostrarErro('Falha de conexão. Verifique sua internet e tente novamente.');
+        } finally {
+            botao.disabled = false;
+            botao.textContent = 'Liberar download';
+        }
+    });
 </script>
 </body>
 </html>
